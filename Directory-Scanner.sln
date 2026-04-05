@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DirectoryScanner.Wpf", "DirectoryScanner.Wpf\DirectoryScanner.Wpf.csproj", "{D173161E-F2E1-4A3C-BC60-9BE5A74B311D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DirectoryScanner.Core", "DirectoryScanner.Core\DirectoryScanner.Core.csproj", "{4E9C50FA-50DE-46DC-BDDF-D26FB11F3AB9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DirectoryScanner.Tests", "DirectoryScanner.Tests\DirectoryScanner.Tests.csproj", "{E61C86A1-3A96-4B4F-8D61-2A813E0E09FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D173161E-F2E1-4A3C-BC60-9BE5A74B311D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D173161E-F2E1-4A3C-BC60-9BE5A74B311D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D173161E-F2E1-4A3C-BC60-9BE5A74B311D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D173161E-F2E1-4A3C-BC60-9BE5A74B311D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E9C50FA-50DE-46DC-BDDF-D26FB11F3AB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E9C50FA-50DE-46DC-BDDF-D26FB11F3AB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E9C50FA-50DE-46DC-BDDF-D26FB11F3AB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E9C50FA-50DE-46DC-BDDF-D26FB11F3AB9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E61C86A1-3A96-4B4F-8D61-2A813E0E09FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E61C86A1-3A96-4B4F-8D61-2A813E0E09FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E61C86A1-3A96-4B4F-8D61-2A813E0E09FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E61C86A1-3A96-4B4F-8D61-2A813E0E09FE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
